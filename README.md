@@ -1,27 +1,24 @@
 # Hi, I'm Umair Chaudhary
 
- A self-taught developer on a journey to become a **Full-Stack MERN Developer**  
-Currently building a strong foundation with core web technologies.
+ **A self-taught developer and data-driven problem solver on a journey to master Machine Learning and Computer Vision.**
 
 ---
 
 ## What I'm Doing Now
-- Building `HTML-CSS-JavaScript-100-Projects` to master basics.
-- Learning JavaScript deeply (ES6+, DOM, logic building).
-- Preparing for React, Node.js & MongoDB.
-- Practicing Git & GitHub workflow through real projects.
+-Building and training models with PyTorch and TensorFlow.
+
+-Using OpenCV to explore image processing and object detection.
+
+-Actively practicing Git & GitHub for MLOps.
+
+***🚀 Next up: Advanced deep learning, GANs, and transformers.***
 
 ---
 
-## Tech Stack (Current & Upcoming)
-**Frontend**  
-HTML • CSS • JavaScript → React (soon)
+## Tech Stack (Current)
+**ML/CV: PyTorch • TensorFlow • OpenCV • Scikit-learn
 
-**Backend**  
-Node.js • Express.js (soon)
+Data: Pandas • NumPy • Matplotlib
 
-**Database**  
-MongoDB (coming soon)
+Tools: VS Code • Git • GitHub • Jupyter Notebooks**  
 
-**Tools**  
-VS Code • Git • GitHub • Chrome DevTools
